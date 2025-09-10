@@ -1,0 +1,103 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36" version="28.2.0">
+  <diagram name="ITI &amp; Airline Class Diagram" id="CXJ6PDPsAnziTh7b7lb6">
+    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="ksb1DqiYuylGbr-jum5F-2" value="&lt;b&gt;Student&lt;/b&gt;&lt;hr&gt;- Id:int&lt;br&gt;- FName:string&lt;br&gt;- LName:string&lt;br&gt;- Age:int&lt;br&gt;- Address:string&lt;br&gt;- Dept_Id:int" style="shape=rectangle;rounded=1;whiteSpace=wrap;html=1;strokeColor=#6c8ebf;fillColor=#dae8fc;" vertex="1" parent="1">
+          <mxGeometry x="270" y="560" width="220" height="160" as="geometry" />
+        </mxCell>
+        <mxCell id="ksb1DqiYuylGbr-jum5F-3" value="&lt;b&gt;Department&lt;/b&gt;&lt;hr/&gt;- Id:int&lt;br/&gt;- Name:string&lt;br/&gt;- Hiring_Date:date&lt;br/&gt;- Ins_Id:int&lt;br/&gt;" style="shape=rectangle;rounded=1;whiteSpace=wrap;html=1;strokeColor=#6c8ebf;fillColor=#dae8fc;" vertex="1" parent="1">
+          <mxGeometry x="580" y="490" width="220" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="ksb1DqiYuylGbr-jum5F-4" value="&lt;b&gt;Instructor&lt;/b&gt;&lt;hr&gt;- Id:int&lt;br&gt;- Name:string&lt;br&gt;- Address:string&lt;br&gt;- Bonus:double&lt;br&gt;- Salary:double&lt;br&gt;- Hour_Rate:double&lt;br&gt;- Dept_Id:int" style="shape=rectangle;rounded=1;whiteSpace=wrap;html=1;strokeColor=#6c8ebf;fillColor=#dae8fc;" vertex="1" parent="1">
+          <mxGeometry x="830" y="560" width="240" height="180" as="geometry" />
+        </mxCell>
+        <mxCell id="ksb1DqiYuylGbr-jum5F-5" value="&lt;b&gt;Course&lt;/b&gt;&lt;hr/&gt;- Id:int&lt;br/&gt;- Name:string&lt;br/&gt;- Duration:string&lt;br/&gt;- Description:string&lt;br/&gt;- Top_Id:int&lt;br/&gt;" style="shape=rectangle;rounded=1;whiteSpace=wrap;html=1;strokeColor=#6c8ebf;fillColor=#dae8fc;" vertex="1" parent="1">
+          <mxGeometry x="180" y="850" width="220" height="160" as="geometry" />
+        </mxCell>
+        <mxCell id="ksb1DqiYuylGbr-jum5F-6" value="&lt;b&gt;Topic&lt;/b&gt;&lt;hr/&gt;- Id:int&lt;br/&gt;- Name:string&lt;br/&gt;" style="shape=rectangle;rounded=1;whiteSpace=wrap;html=1;strokeColor=#6c8ebf;fillColor=#dae8fc;" vertex="1" parent="1">
+          <mxGeometry x="490" y="740" width="200" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="ksb1DqiYuylGbr-jum5F-7" value="&lt;b&gt;Stud_Course&lt;/b&gt;&lt;hr/&gt;- Stud_Id:int&lt;br/&gt;- Course_Id:int&lt;br/&gt;- Grade:string&lt;br/&gt;" style="shape=rectangle;rounded=1;whiteSpace=wrap;html=1;strokeColor=#6c8ebf;fillColor=#dae8fc;" vertex="1" parent="1">
+          <mxGeometry x="830" y="750" width="220" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="ksb1DqiYuylGbr-jum5F-8" value="&lt;b&gt;Course_Instructor&lt;/b&gt;&lt;hr&gt;- Course_Id:int&lt;br&gt;- Ins_Id:int&lt;br&gt;- Evaluation:string" style="shape=rectangle;rounded=1;whiteSpace=wrap;html=1;strokeColor=#6c8ebf;fillColor=#dae8fc;" vertex="1" parent="1">
+          <mxGeometry x="1110" y="820" width="240" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="ksb1DqiYuylGbr-jum5F-9" value="" style="endArrow=block;endFill=1;html=1;strokeWidth=2;" edge="1" parent="1" source="ksb1DqiYuylGbr-jum5F-2" target="ksb1DqiYuylGbr-jum5F-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ksb1DqiYuylGbr-jum5F-10" value="" style="endArrow=block;endFill=1;html=1;strokeWidth=2;" edge="1" parent="1" source="ksb1DqiYuylGbr-jum5F-4" target="ksb1DqiYuylGbr-jum5F-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ksb1DqiYuylGbr-jum5F-11" value="" style="endArrow=block;endFill=1;html=1;strokeWidth=2;" edge="1" parent="1" source="ksb1DqiYuylGbr-jum5F-5" target="ksb1DqiYuylGbr-jum5F-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ksb1DqiYuylGbr-jum5F-12" value="" style="endArrow=block;endFill=1;html=1;strokeWidth=2;" edge="1" parent="1" source="ksb1DqiYuylGbr-jum5F-7" target="ksb1DqiYuylGbr-jum5F-2">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="790" y="750" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ksb1DqiYuylGbr-jum5F-13" value="" style="endArrow=block;endFill=1;html=1;strokeWidth=2;" edge="1" parent="1" source="ksb1DqiYuylGbr-jum5F-7" target="ksb1DqiYuylGbr-jum5F-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ksb1DqiYuylGbr-jum5F-14" value="" style="endArrow=block;endFill=1;html=1;strokeWidth=2;exitX=0.071;exitY=0.992;exitDx=0;exitDy=0;entryX=1;entryY=0.875;entryDx=0;entryDy=0;entryPerimeter=0;exitPerimeter=0;" edge="1" parent="1" source="ksb1DqiYuylGbr-jum5F-8" target="ksb1DqiYuylGbr-jum5F-5">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ksb1DqiYuylGbr-jum5F-15" value="" style="endArrow=block;endFill=1;html=1;strokeWidth=2;" edge="1" parent="1" source="ksb1DqiYuylGbr-jum5F-8" target="ksb1DqiYuylGbr-jum5F-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ksb1DqiYuylGbr-jum5F-16" value="&lt;b&gt;Aircraft&lt;/b&gt;&lt;hr/&gt;- Id:int&lt;br/&gt;- Capacity:int&lt;br/&gt;- Model:string&lt;br/&gt;- Maj_pilot:string&lt;br/&gt;- Assistant:string&lt;br/&gt;- Host1:string&lt;br/&gt;- Host2:string&lt;br/&gt;- AL_Id:int&lt;br/&gt;" style="shape=rectangle;rounded=1;whiteSpace=wrap;html=1;strokeColor=#6c8ebf;fillColor=#dae8fc;" vertex="1" parent="1">
+          <mxGeometry x="280" y="1520" width="260" height="190" as="geometry" />
+        </mxCell>
+        <mxCell id="ksb1DqiYuylGbr-jum5F-17" value="&lt;b&gt;Airline&lt;/b&gt;&lt;hr/&gt;- Id:int&lt;br/&gt;- Name:string&lt;br/&gt;- Address:string&lt;br/&gt;- Cont_person:string&lt;br/&gt;" style="shape=rectangle;rounded=1;whiteSpace=wrap;html=1;strokeColor=#6c8ebf;fillColor=#dae8fc;" vertex="1" parent="1">
+          <mxGeometry x="570" y="1235" width="220" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="ksb1DqiYuylGbr-jum5F-18" value="&lt;b&gt;Airline_Phones&lt;/b&gt;&lt;hr/&gt;- AL_Id:int&lt;br/&gt;- Phone:string&lt;br/&gt;" style="shape=rectangle;rounded=1;whiteSpace=wrap;html=1;strokeColor=#6c8ebf;fillColor=#dae8fc;" vertex="1" parent="1">
+          <mxGeometry x="930" y="1160" width="200" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="ksb1DqiYuylGbr-jum5F-19" value="&lt;b&gt;Transaction&lt;/b&gt;&lt;hr/&gt;- Id:int&lt;br/&gt;- Description:string&lt;br/&gt;- Amount:double&lt;br/&gt;- Date:date&lt;br/&gt;- AL_Id:int&lt;br/&gt;" style="shape=rectangle;rounded=1;whiteSpace=wrap;html=1;strokeColor=#6c8ebf;fillColor=#dae8fc;" vertex="1" parent="1">
+          <mxGeometry x="1040" y="1310" width="240" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="ksb1DqiYuylGbr-jum5F-20" value="&lt;b&gt;Employee&lt;/b&gt;&lt;hr/&gt;- Id:int&lt;br/&gt;- Name:string&lt;br/&gt;- Address:string&lt;br/&gt;- Gender:string&lt;br/&gt;- Position:string&lt;br/&gt;- BD_Year:int&lt;br/&gt;- BD_Month:int&lt;br/&gt;- BD_Day:int&lt;br/&gt;- AL_Id:int&lt;br/&gt;" style="shape=rectangle;rounded=1;whiteSpace=wrap;html=1;strokeColor=#6c8ebf;fillColor=#dae8fc;" vertex="1" parent="1">
+          <mxGeometry x="654" y="1400" width="280" height="190" as="geometry" />
+        </mxCell>
+        <mxCell id="ksb1DqiYuylGbr-jum5F-21" value="&lt;b&gt;Emp_Qualifications&lt;/b&gt;&lt;hr/&gt;- Emp_Id:int&lt;br/&gt;- Qualifications:string&lt;br/&gt;" style="shape=rectangle;rounded=1;whiteSpace=wrap;html=1;strokeColor=#6c8ebf;fillColor=#dae8fc;" vertex="1" parent="1">
+          <mxGeometry x="990" y="1470" width="220" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="ksb1DqiYuylGbr-jum5F-22" value="&lt;b&gt;Route&lt;/b&gt;&lt;hr/&gt;- Id:int&lt;br/&gt;- Distance:int&lt;br/&gt;- Destination:string&lt;br/&gt;- Origin:string&lt;br/&gt;- Classification:string&lt;br/&gt;" style="shape=rectangle;rounded=1;whiteSpace=wrap;html=1;strokeColor=#6c8ebf;fillColor=#dae8fc;" vertex="1" parent="1">
+          <mxGeometry x="620" y="1750" width="240" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="ksb1DqiYuylGbr-jum5F-23" value="&lt;b&gt;Aircraft_Routes&lt;/b&gt;&lt;hr/&gt;- AC_Id:int&lt;br/&gt;- Route_Id:int&lt;br/&gt;- Departure:datetime&lt;br/&gt;- Num_Of_Pass:int&lt;br/&gt;- Price:double&lt;br/&gt;- Arrival:datetime&lt;br/&gt;" style="shape=rectangle;rounded=1;whiteSpace=wrap;html=1;strokeColor=#6c8ebf;fillColor=#dae8fc;" vertex="1" parent="1">
+          <mxGeometry x="960" y="1600" width="260" height="170" as="geometry" />
+        </mxCell>
+        <mxCell id="ksb1DqiYuylGbr-jum5F-24" value="" style="endArrow=block;endFill=1;html=1;strokeWidth=2;" edge="1" parent="1" source="ksb1DqiYuylGbr-jum5F-16" target="ksb1DqiYuylGbr-jum5F-17">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ksb1DqiYuylGbr-jum5F-25" value="" style="endArrow=block;endFill=1;html=1;strokeWidth=2;" edge="1" parent="1" source="ksb1DqiYuylGbr-jum5F-18" target="ksb1DqiYuylGbr-jum5F-17">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ksb1DqiYuylGbr-jum5F-26" value="" style="endArrow=block;endFill=1;html=1;strokeWidth=2;" edge="1" parent="1" source="ksb1DqiYuylGbr-jum5F-19" target="ksb1DqiYuylGbr-jum5F-17">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ksb1DqiYuylGbr-jum5F-27" value="" style="endArrow=block;endFill=1;html=1;strokeWidth=2;" edge="1" parent="1" source="ksb1DqiYuylGbr-jum5F-20" target="ksb1DqiYuylGbr-jum5F-17">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ksb1DqiYuylGbr-jum5F-28" value="" style="endArrow=block;endFill=1;html=1;strokeWidth=2;" edge="1" parent="1" source="ksb1DqiYuylGbr-jum5F-21" target="ksb1DqiYuylGbr-jum5F-20">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ksb1DqiYuylGbr-jum5F-29" value="" style="endArrow=block;endFill=1;html=1;strokeWidth=2;" edge="1" parent="1" source="ksb1DqiYuylGbr-jum5F-23" target="ksb1DqiYuylGbr-jum5F-16">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ksb1DqiYuylGbr-jum5F-30" value="" style="endArrow=block;endFill=1;html=1;strokeWidth=2;" edge="1" parent="1" source="ksb1DqiYuylGbr-jum5F-23" target="ksb1DqiYuylGbr-jum5F-22">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
